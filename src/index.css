@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --font-board: "Barlow Condensed", "IBM Plex Mono", ui-sans-serif, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-rail-blue: #17365D;
+  --color-rail-blue-dark: #102642;
+  --color-rail-blue-light: #204A7F;
+  --color-rail-ivory: #F4F0E6;
+  --color-rail-ivory-dark: #E8E1D1;
+  --color-rail-border: #CFC6B4;
+  --color-rail-yellow: #E5B52B;
+  --color-rail-yellow-dark: #8C6300;
+  --color-rail-yellow-soft: #FCF4D9;
+  --color-rail-green: #26734D;
+  --color-rail-green-dark: #1C573A;
+  --color-rail-green-soft: #E6F2EB;
+  --color-rail-charcoal: #252A30;
+  --color-rail-slate: #4F5863;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F4F0E6;
+    color: #252A30;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+  }
+
+  .font-board {
+    font-family: var(--font-board);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.025em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button, a, input, select, textarea {
+    outline-offset: 2px;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #17365D;
+  }
+}
+
+/* Classic Indian railway platform nameboard plaque */
+.station-sign {
+  background-color: #E5B52B;
+  color: #1A1D21;
+  border: 2px solid #1A1D21;
+  font-family: var(--font-board);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Perforated ticket seam */
+.ticket-seam {
+  border-top: 1.5px dashed #BFB59E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
