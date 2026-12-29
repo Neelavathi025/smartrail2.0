@@ -1,0 +1,56 @@
+{
+  "databaseName": "SmartRail 2.0 Local JSON Store",
+  "engine": "Node.js filesystem JSON persistence",
+  "runtimeDirectory": "server/data/ (gitignored)",
+  "seedSources": [
+    "src/data/seedData.ts",
+    "src/data/routeSequences.ts"
+  ],
+  "stores": {
+    "smartrail-db.json": {
+      "version": 3,
+      "collections": {
+        "stations": {
+          "description": "Indian railway stations and operational metadata",
+          "fields": ["id", "code", "name", "city", "region", "platforms", "dailyDepartures", "status"]
+        },
+        "trains": {
+          "description": "Train catalog with operating days, route endpoints, and class seat inventories",
+          "fields": ["id", "number", "name", "type", "originCode", "destinationCode", "departureTime", "arrivalTime", "durationMinutes", "distanceKm", "operatingDays", "classes", "status"]
+        },
+        "schedules": {
+          "description": "Managed intermediate stop sequences and arrival/departure timings per train",
+          "fields": ["trainNumber", "operatingDays", "stops[]"]
+        },
+        "users": {
+          "description": "Demo passenger and admin profiles (no passwords stored)",
+          "fields": ["id", "fullName", "email", "role", "createdAt"]
+        },
+        "bookings": {
+          "description": "Direct and connecting passenger bookings with PNR, fare breakdown, legs, and QR reference",
+          "fields": ["id", "pnr", "userId", "passengerName", "passengerEmail", "trainId", "trainNumber", "trainName", "originCode", "destinationCode", "journeyDate", "departureTime", "arrivalTime", "classType", "passengers", "totalFare", "status", "legs[]", "qrReference"]
+        },
+        "cancellations": {
+          "description": "Authoritative cancellation records with refund calculation snapshots",
+          "fields": ["bookingId", "pnr", "cancelledAt", "cancelledBy", "refundAmount", "cancellationFee", "reason"]
+        },
+        "auditLogs": {
+          "description": "Admin dashboard mutation audit entries",
+          "fields": ["id", "timestamp", "actorEmail", "action", "entityType", "entityId", "summary"]
+        }
+      }
+    },
+    "smartrail-tracking.json": {
+      "collections": {
+        "stagesByBookingId": "Map of booking ID to demonstration journey stage and update timestamp",
+        "alertPreferencesByBookingId": "Per-booking smart stop alert thresholds (60m, 30m, 10m, arrival)",
+        "alerts": "History of generated in-app alerts to prevent duplicates"
+      }
+    },
+    "smartrail-transfer-rules.json": {
+      "format": "Record<stationCode, minTransferMinutes>",
+      "validation": "Integer between 5 and 180 minutes; managed exclusively by admin role",
+      "defaultMinutes": 30
+    }
+  }
+}

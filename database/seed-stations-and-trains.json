@@ -1,0 +1,1254 @@
+{
+  "generatedFrom": "src/data/seedData.ts",
+  "note": "Static reference snapshot of seeded railway network data (no user emails, tokens, or personal records).",
+  "stations": [
+    {
+      "id": "st-sbc",
+      "code": "SBC",
+      "name": "KSR Bengaluru City Junction",
+      "city": "Bengaluru",
+      "region": "South Western Railway",
+      "platforms": 10,
+      "dailyDepartures": 184,
+      "status": "Operational"
+    },
+    {
+      "id": "st-ypr",
+      "code": "YPR",
+      "name": "Yesvantpur Junction",
+      "city": "Bengaluru",
+      "region": "South Western Railway",
+      "platforms": 6,
+      "dailyDepartures": 96,
+      "status": "Operational"
+    },
+    {
+      "id": "st-mas",
+      "code": "MAS",
+      "name": "Chennai Central",
+      "city": "Chennai",
+      "region": "Southern Railway",
+      "platforms": 17,
+      "dailyDepartures": 210,
+      "status": "Operational"
+    },
+    {
+      "id": "st-mys",
+      "code": "MYS",
+      "name": "Mysuru Junction",
+      "city": "Mysuru",
+      "region": "South Western Railway",
+      "platforms": 6,
+      "dailyDepartures": 72,
+      "status": "Operational"
+    },
+    {
+      "id": "st-hyb",
+      "code": "HYB",
+      "name": "Hyderabad Deccan",
+      "city": "Hyderabad",
+      "region": "South Central Railway",
+      "platforms": 6,
+      "dailyDepartures": 88,
+      "status": "Operational"
+    },
+    {
+      "id": "st-ndls",
+      "code": "NDLS",
+      "name": "New Delhi",
+      "city": "New Delhi",
+      "region": "Northern Railway",
+      "platforms": 16,
+      "dailyDepartures": 245,
+      "status": "Operational"
+    },
+    {
+      "id": "st-csmt",
+      "code": "CSMT",
+      "name": "Mumbai CSMT",
+      "city": "Mumbai",
+      "region": "Central Railway",
+      "platforms": 18,
+      "dailyDepartures": 228,
+      "status": "Operational"
+    },
+    {
+      "id": "st-hwh",
+      "code": "HWH",
+      "name": "Howrah Junction",
+      "city": "Kolkata",
+      "region": "Eastern Railway",
+      "platforms": 23,
+      "dailyDepartures": 262,
+      "status": "Operational"
+    },
+    {
+      "id": "st-ers",
+      "code": "ERS",
+      "name": "Ernakulam Junction",
+      "city": "Kochi",
+      "region": "Southern Railway",
+      "platforms": 6,
+      "dailyDepartures": 84,
+      "status": "Operational"
+    },
+    {
+      "id": "st-pune",
+      "code": "PUNE",
+      "name": "Pune Junction",
+      "city": "Pune",
+      "region": "Central Railway",
+      "platforms": 6,
+      "dailyDepartures": 132,
+      "status": "Upgrading"
+    }
+  ],
+  "trains": [
+    {
+      "id": "tr-20607",
+      "number": "20607",
+      "name": "Chennai–Mysuru Vande Bharat Express",
+      "type": "Vande Bharat",
+      "originCode": "MAS",
+      "destinationCode": "MYS",
+      "departureTime": "05:50",
+      "arrivalTime": "12:20",
+      "durationMinutes": 390,
+      "stops": 4,
+      "distanceKm": 500,
+      "daysOfOperation": "Except Wed",
+      "status": "On Schedule",
+      "onTimePercent": 97,
+      "amenities": [
+        "Executive Lounge",
+        "Onboard Catering",
+        "Bio-Vacuum Toilets",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "EC",
+          "fare": 2295,
+          "availableSeats": 18,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 18",
+          "coachPrefix": "E1"
+        },
+        {
+          "classType": "CC",
+          "fare": 1200,
+          "availableSeats": 64,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 64",
+          "coachPrefix": "C4"
+        }
+      ]
+    },
+    {
+      "id": "tr-12007",
+      "number": "12007",
+      "name": "Shatabdi Express",
+      "type": "Rajdhani / Shatabdi",
+      "originCode": "MAS",
+      "destinationCode": "SBC",
+      "departureTime": "06:00",
+      "arrivalTime": "10:50",
+      "durationMinutes": 290,
+      "stops": 2,
+      "distanceKm": 362,
+      "daysOfOperation": "Except Wed",
+      "status": "On Schedule",
+      "onTimePercent": 96,
+      "amenities": [
+        "Meals Included",
+        "Charging Points",
+        "Reading Lights"
+      ],
+      "classes": [
+        {
+          "classType": "EC",
+          "fare": 1755,
+          "availableSeats": 12,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 12",
+          "coachPrefix": "E1"
+        },
+        {
+          "classType": "CC",
+          "fare": 965,
+          "availableSeats": 48,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 48",
+          "coachPrefix": "C3"
+        }
+      ]
+    },
+    {
+      "id": "tr-12028",
+      "number": "12028",
+      "name": "KSR Bengaluru–Chennai Shatabdi",
+      "type": "Rajdhani / Shatabdi",
+      "originCode": "SBC",
+      "destinationCode": "MAS",
+      "departureTime": "06:00",
+      "arrivalTime": "11:00",
+      "durationMinutes": 300,
+      "stops": 2,
+      "distanceKm": 362,
+      "daysOfOperation": "Except Tue",
+      "status": "On Schedule",
+      "onTimePercent": 95,
+      "amenities": [
+        "Meals Included",
+        "Reclining Seats",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "EC",
+          "fare": 1740,
+          "availableSeats": 9,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 9",
+          "coachPrefix": "E1"
+        },
+        {
+          "classType": "CC",
+          "fare": 950,
+          "availableSeats": 52,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 52",
+          "coachPrefix": "C2"
+        }
+      ]
+    },
+    {
+      "id": "tr-12608",
+      "number": "12608",
+      "name": "Lalbagh Superfast Express",
+      "type": "Superfast Express",
+      "originCode": "SBC",
+      "destinationCode": "MAS",
+      "departureTime": "06:20",
+      "arrivalTime": "12:15",
+      "durationMinutes": 355,
+      "stops": 7,
+      "distanceKm": 362,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 93,
+      "amenities": [
+        "Pantry Service",
+        "Reserved Sitting",
+        "Mobile Charging"
+      ],
+      "classes": [
+        {
+          "classType": "CC",
+          "fare": 575,
+          "availableSeats": 31,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 31",
+          "coachPrefix": "C1"
+        },
+        {
+          "classType": "2S",
+          "fare": 165,
+          "availableSeats": 88,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 88",
+          "coachPrefix": "D4"
+        }
+      ]
+    },
+    {
+      "id": "tr-16022",
+      "number": "16022",
+      "name": "Kaveri Express",
+      "type": "Mail / Express",
+      "originCode": "MYS",
+      "destinationCode": "MAS",
+      "departureTime": "21:00",
+      "arrivalTime": "06:45",
+      "durationMinutes": 585,
+      "stops": 10,
+      "distanceKm": 500,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 90,
+      "amenities": [
+        "Bedding in AC",
+        "Charging Points",
+        "Emergency Medical Kit"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 1945,
+          "availableSeats": 4,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 4",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 1165,
+          "availableSeats": 11,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 11",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 825,
+          "availableSeats": 6,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 6",
+          "coachPrefix": "B3"
+        },
+        {
+          "classType": "SL",
+          "fare": 315,
+          "availableSeats": 14,
+          "availabilityCategory": "WL",
+          "availabilityLabel": "WL 14",
+          "coachPrefix": "S5"
+        }
+      ]
+    },
+    {
+      "id": "tr-12614",
+      "number": "12614",
+      "name": "Wodeyar Superfast Express",
+      "type": "Superfast Express",
+      "originCode": "MYS",
+      "destinationCode": "SBC",
+      "departureTime": "08:15",
+      "arrivalTime": "10:35",
+      "durationMinutes": 140,
+      "stops": 3,
+      "distanceKm": 139,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 94,
+      "amenities": [
+        "Chair Car Seating",
+        "Snacks Available"
+      ],
+      "classes": [
+        {
+          "classType": "CC",
+          "fare": 345,
+          "availableSeats": 42,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 42",
+          "coachPrefix": "C2"
+        },
+        {
+          "classType": "2S",
+          "fare": 105,
+          "availableSeats": 94,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 94",
+          "coachPrefix": "D3"
+        }
+      ]
+    },
+    {
+      "id": "tr-16526",
+      "number": "16526",
+      "name": "Kanyakumari Island Express",
+      "type": "Mail / Express",
+      "originCode": "SBC",
+      "destinationCode": "ERS",
+      "departureTime": "11:40",
+      "arrivalTime": "22:15",
+      "durationMinutes": 635,
+      "stops": 11,
+      "distanceKm": 584,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 89,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 1320,
+          "availableSeats": 8,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 8",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 930,
+          "availableSeats": 26,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 26",
+          "coachPrefix": "B2"
+        },
+        {
+          "classType": "SL",
+          "fare": 355,
+          "availableSeats": 9,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 9",
+          "coachPrefix": "S4"
+        }
+      ]
+    },
+    {
+      "id": "tr-12785",
+      "number": "12785",
+      "name": "Kacheguda–KSR Bengaluru SF Express",
+      "type": "Superfast Express",
+      "originCode": "HYB",
+      "destinationCode": "SBC",
+      "departureTime": "19:05",
+      "arrivalTime": "06:20",
+      "durationMinutes": 675,
+      "stops": 9,
+      "distanceKm": 628,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 92,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Clean Linen"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 2310,
+          "availableSeats": 6,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 6",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 1390,
+          "availableSeats": 19,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 19",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 985,
+          "availableSeats": 37,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 37",
+          "coachPrefix": "B4"
+        },
+        {
+          "classType": "SL",
+          "fare": 380,
+          "availableSeats": 11,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 11",
+          "coachPrefix": "S6"
+        }
+      ]
+    },
+    {
+      "id": "tr-12786",
+      "number": "12786",
+      "name": "KSR Bengaluru–Hyderabad Deccan SF",
+      "type": "Superfast Express",
+      "originCode": "SBC",
+      "destinationCode": "HYB",
+      "departureTime": "18:20",
+      "arrivalTime": "05:40",
+      "durationMinutes": 680,
+      "stops": 9,
+      "distanceKm": 628,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 91,
+      "amenities": [
+        "AC Bedding",
+        "Charging Points",
+        "Catering"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 1385,
+          "availableSeats": 14,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 14",
+          "coachPrefix": "A2"
+        },
+        {
+          "classType": "3A",
+          "fare": 975,
+          "availableSeats": 41,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 41",
+          "coachPrefix": "B3"
+        },
+        {
+          "classType": "SL",
+          "fare": 375,
+          "availableSeats": 29,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 29",
+          "coachPrefix": "S5"
+        }
+      ]
+    },
+    {
+      "id": "tr-12627",
+      "number": "12627",
+      "name": "Karnataka Express",
+      "type": "Superfast Express",
+      "originCode": "SBC",
+      "destinationCode": "NDLS",
+      "departureTime": "19:20",
+      "arrivalTime": "09:00",
+      "durationMinutes": 2260,
+      "stops": 18,
+      "distanceKm": 2404,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 88,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Bio-Toilets",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 5490,
+          "availableSeats": 3,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 3",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 3240,
+          "availableSeats": 16,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 16",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 2255,
+          "availableSeats": 44,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 44",
+          "coachPrefix": "B5"
+        },
+        {
+          "classType": "SL",
+          "fare": 865,
+          "availableSeats": 18,
+          "availabilityCategory": "WL",
+          "availabilityLabel": "WL 18",
+          "coachPrefix": "S7"
+        }
+      ]
+    },
+    {
+      "id": "tr-12628",
+      "number": "12628",
+      "name": "Karnataka Express (Down)",
+      "type": "Superfast Express",
+      "originCode": "NDLS",
+      "destinationCode": "YPR",
+      "departureTime": "20:20",
+      "arrivalTime": "12:00",
+      "durationMinutes": 2380,
+      "stops": 19,
+      "distanceKm": 2398,
+      "daysOfOperation": "Daily",
+      "status": "Delayed",
+      "onTimePercent": 84,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 3230,
+          "availableSeats": 9,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 9",
+          "coachPrefix": "A2"
+        },
+        {
+          "classType": "3A",
+          "fare": 2245,
+          "availableSeats": 28,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 28",
+          "coachPrefix": "B3"
+        },
+        {
+          "classType": "SL",
+          "fare": 860,
+          "availableSeats": 7,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 7",
+          "coachPrefix": "S8"
+        }
+      ]
+    },
+    {
+      "id": "tr-12951",
+      "number": "12951",
+      "name": "Mumbai–New Delhi Rajdhani Express",
+      "type": "Rajdhani / Shatabdi",
+      "originCode": "CSMT",
+      "destinationCode": "NDLS",
+      "departureTime": "17:00",
+      "arrivalTime": "08:32",
+      "durationMinutes": 932,
+      "stops": 6,
+      "distanceKm": 1384,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 96,
+      "amenities": [
+        "All Meals Included",
+        "Bedding Included",
+        "High-Priority Track"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 4825,
+          "availableSeats": 6,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 6",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 2910,
+          "availableSeats": 22,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 22",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 2075,
+          "availableSeats": 49,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 49",
+          "coachPrefix": "B4"
+        }
+      ]
+    },
+    {
+      "id": "tr-12124",
+      "number": "12124",
+      "name": "Deccan Queen Superfast Express",
+      "type": "Superfast Express",
+      "originCode": "PUNE",
+      "destinationCode": "CSMT",
+      "departureTime": "07:15",
+      "arrivalTime": "10:25",
+      "durationMinutes": 190,
+      "stops": 3,
+      "distanceKm": 192,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 95,
+      "amenities": [
+        "Dining Car",
+        "VistaDome Coach",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "EC",
+          "fare": 1120,
+          "availableSeats": 11,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 11",
+          "coachPrefix": "E1"
+        },
+        {
+          "classType": "CC",
+          "fare": 385,
+          "availableSeats": 56,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 56",
+          "coachPrefix": "C3"
+        },
+        {
+          "classType": "2S",
+          "fare": 110,
+          "availableSeats": 92,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 92",
+          "coachPrefix": "D5"
+        }
+      ]
+    },
+    {
+      "id": "tr-12123",
+      "number": "12123",
+      "name": "Mumbai–Pune Deccan Queen",
+      "type": "Superfast Express",
+      "originCode": "CSMT",
+      "destinationCode": "PUNE",
+      "departureTime": "17:10",
+      "arrivalTime": "20:25",
+      "durationMinutes": 195,
+      "stops": 3,
+      "distanceKm": 192,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 94,
+      "amenities": [
+        "Dining Car",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "CC",
+          "fare": 385,
+          "availableSeats": 38,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 38",
+          "coachPrefix": "C2"
+        },
+        {
+          "classType": "2S",
+          "fare": 110,
+          "availableSeats": 76,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 76",
+          "coachPrefix": "D4"
+        }
+      ]
+    },
+    {
+      "id": "tr-12841",
+      "number": "12841",
+      "name": "Coromandel Superfast Express",
+      "type": "Superfast Express",
+      "originCode": "HWH",
+      "destinationCode": "MAS",
+      "departureTime": "15:20",
+      "arrivalTime": "17:00",
+      "durationMinutes": 1540,
+      "stops": 13,
+      "distanceKm": 1659,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 90,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 4460,
+          "availableSeats": 5,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 5",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 2635,
+          "availableSeats": 15,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 15",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 1840,
+          "availableSeats": 33,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 33",
+          "coachPrefix": "B6"
+        },
+        {
+          "classType": "SL",
+          "fare": 710,
+          "availableSeats": 12,
+          "availabilityCategory": "WL",
+          "availabilityLabel": "WL 12",
+          "coachPrefix": "S8"
+        }
+      ]
+    },
+    {
+      "id": "tr-12842",
+      "number": "12842",
+      "name": "Coromandel Express (Up)",
+      "type": "Superfast Express",
+      "originCode": "MAS",
+      "destinationCode": "HWH",
+      "departureTime": "12:45",
+      "arrivalTime": "14:20",
+      "durationMinutes": 1535,
+      "stops": 13,
+      "distanceKm": 1659,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 91,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 2635,
+          "availableSeats": 12,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 12",
+          "coachPrefix": "A2"
+        },
+        {
+          "classType": "3A",
+          "fare": 1840,
+          "availableSeats": 29,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 29",
+          "coachPrefix": "B4"
+        },
+        {
+          "classType": "SL",
+          "fare": 710,
+          "availableSeats": 8,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 8",
+          "coachPrefix": "S6"
+        }
+      ]
+    },
+    {
+      "id": "tr-12214",
+      "number": "12214",
+      "name": "Yesvantpur–Howrah Duronto Link",
+      "type": "Superfast Express",
+      "originCode": "YPR",
+      "destinationCode": "HWH",
+      "departureTime": "13:35",
+      "arrivalTime": "16:25",
+      "durationMinutes": 1610,
+      "stops": 6,
+      "distanceKm": 1945,
+      "daysOfOperation": "Tue, Thu, Sun",
+      "status": "On Schedule",
+      "onTimePercent": 92,
+      "amenities": [
+        "Onboard Meals",
+        "AC Bedding",
+        "High Speed Corridor"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 2980,
+          "availableSeats": 10,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 10",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 2095,
+          "availableSeats": 27,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 27",
+          "coachPrefix": "B2"
+        },
+        {
+          "classType": "SL",
+          "fare": 795,
+          "availableSeats": 19,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 19",
+          "coachPrefix": "S4"
+        }
+      ]
+    },
+    {
+      "id": "tr-12302",
+      "number": "12302",
+      "name": "Howrah Rajdhani Express",
+      "type": "Rajdhani / Shatabdi",
+      "originCode": "NDLS",
+      "destinationCode": "HWH",
+      "departureTime": "16:50",
+      "arrivalTime": "09:55",
+      "durationMinutes": 1025,
+      "stops": 7,
+      "distanceKm": 1451,
+      "daysOfOperation": "Except Fri",
+      "status": "On Schedule",
+      "onTimePercent": 96,
+      "amenities": [
+        "All Meals Included",
+        "Bedding Included",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 4990,
+          "availableSeats": 4,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 4",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 2995,
+          "availableSeats": 18,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 18",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 2140,
+          "availableSeats": 42,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 42",
+          "coachPrefix": "B5"
+        }
+      ]
+    },
+    {
+      "id": "tr-12695",
+      "number": "12695",
+      "name": "Chennai–Ernakulam Superfast",
+      "type": "Superfast Express",
+      "originCode": "MAS",
+      "destinationCode": "ERS",
+      "departureTime": "15:20",
+      "arrivalTime": "03:10",
+      "durationMinutes": 710,
+      "stops": 9,
+      "distanceKm": 696,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 91,
+      "amenities": [
+        "AC Bedding",
+        "Charging Points",
+        "Pantry"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 1525,
+          "availableSeats": 10,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 10",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 1075,
+          "availableSeats": 24,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 24",
+          "coachPrefix": "B3"
+        },
+        {
+          "classType": "SL",
+          "fare": 410,
+          "availableSeats": 16,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 16",
+          "coachPrefix": "S5"
+        }
+      ]
+    },
+    {
+      "id": "tr-12723",
+      "number": "12723",
+      "name": "Telangana Superfast Express",
+      "type": "Superfast Express",
+      "originCode": "HYB",
+      "destinationCode": "NDLS",
+      "departureTime": "06:00",
+      "arrivalTime": "07:40",
+      "durationMinutes": 1540,
+      "stops": 12,
+      "distanceKm": 1677,
+      "daysOfOperation": "Daily",
+      "status": "Maintenance",
+      "onTimePercent": 87,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 4510,
+          "availableSeats": 4,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 4",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 2680,
+          "availableSeats": 14,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 14",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 1875,
+          "availableSeats": 36,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 36",
+          "coachPrefix": "B4"
+        },
+        {
+          "classType": "SL",
+          "fare": 720,
+          "availableSeats": 15,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 15",
+          "coachPrefix": "S6"
+        }
+      ]
+    },
+    {
+      "id": "tr-11014",
+      "number": "11014",
+      "name": "Coimbatore–Mumbai CSMT Express",
+      "type": "Mail / Express",
+      "originCode": "SBC",
+      "destinationCode": "CSMT",
+      "departureTime": "16:00",
+      "arrivalTime": "13:55",
+      "durationMinutes": 1315,
+      "stops": 15,
+      "distanceKm": 1136,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 89,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "2A",
+          "fare": 2040,
+          "availableSeats": 9,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 9",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 1425,
+          "availableSeats": 31,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 31",
+          "coachPrefix": "B3"
+        },
+        {
+          "classType": "SL",
+          "fare": 540,
+          "availableSeats": 22,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 22",
+          "coachPrefix": "S6"
+        }
+      ]
+    },
+    {
+      "id": "tr-12613",
+      "number": "12613",
+      "name": "Wodeyar Superfast Express (Down)",
+      "type": "Superfast Express",
+      "originCode": "SBC",
+      "destinationCode": "MYS",
+      "departureTime": "15:15",
+      "arrivalTime": "17:35",
+      "durationMinutes": 140,
+      "stops": 3,
+      "distanceKm": 139,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 95,
+      "amenities": [
+        "Chair Car Seating",
+        "Snacks Available",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "CC",
+          "fare": 345,
+          "availableSeats": 36,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 36",
+          "coachPrefix": "C1"
+        },
+        {
+          "classType": "2S",
+          "fare": 105,
+          "availableSeats": 82,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 82",
+          "coachPrefix": "D2"
+        }
+      ]
+    },
+    {
+      "id": "tr-12621",
+      "number": "12621",
+      "name": "Tamil Nadu Superfast Express",
+      "type": "Superfast Express",
+      "originCode": "MAS",
+      "destinationCode": "NDLS",
+      "departureTime": "22:00",
+      "arrivalTime": "06:35",
+      "durationMinutes": 1955,
+      "stops": 10,
+      "distanceKm": 2182,
+      "daysOfOperation": "Daily",
+      "status": "On Schedule",
+      "onTimePercent": 91,
+      "amenities": [
+        "Pantry Car",
+        "AC Bedding",
+        "Bio-Toilets",
+        "Charging Points"
+      ],
+      "classes": [
+        {
+          "classType": "1A",
+          "fare": 5180,
+          "availableSeats": 4,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 4",
+          "coachPrefix": "H1"
+        },
+        {
+          "classType": "2A",
+          "fare": 3065,
+          "availableSeats": 13,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 13",
+          "coachPrefix": "A1"
+        },
+        {
+          "classType": "3A",
+          "fare": 2145,
+          "availableSeats": 39,
+          "availabilityCategory": "AVL",
+          "availabilityLabel": "AVL 39",
+          "coachPrefix": "B4"
+        },
+        {
+          "classType": "SL",
+          "fare": 820,
+          "availableSeats": 17,
+          "availabilityCategory": "RAC",
+          "availabilityLabel": "RAC 17",
+          "coachPrefix": "S7"
+        }
+      ]
+    }
+  ],
+  "defaultStationTransferRequirements": [
+    {
+      "stationCode": "CSMT",
+      "stationName": "Mumbai CSMT",
+      "minTransferMinutes": 45,
+      "platformGuidance": "Allow 45 minutes when transferring between suburban/mainline wings and Platform 18.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "ERS",
+      "stationName": "Ernakulam Junction",
+      "minTransferMinutes": 25,
+      "platformGuidance": "Moderate junction; use the elevator FOB for heavy luggage.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "HWH",
+      "stationName": "Howrah Junction",
+      "minTransferMinutes": 45,
+      "platformGuidance": "Large Old/New complex terminal; allow 45 minutes between distant complexes.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "HYB",
+      "stationName": "Hyderabad Deccan",
+      "minTransferMinutes": 30,
+      "platformGuidance": "Check platform coach position boards before crossing the central FOB.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "MAS",
+      "stationName": "Chennai Central",
+      "minTransferMinutes": 35,
+      "platformGuidance": "Large terminal junction; allow 35 minutes for end-platform walks and baggage.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "MYS",
+      "stationName": "Mysuru Junction",
+      "minTransferMinutes": 20,
+      "platformGuidance": "Compact junction layout; 20 minutes is normally sufficient between platforms.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "NDLS",
+      "stationName": "New Delhi",
+      "minTransferMinutes": 45,
+      "platformGuidance": "Major 16-platform terminal; allow 45 minutes including concourse transfers.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "PUNE",
+      "stationName": "Pune Junction",
+      "minTransferMinutes": 25,
+      "platformGuidance": "Check platform indicator boards for arriving and connecting coaches.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "SBC",
+      "stationName": "KSR Bengaluru City Junction",
+      "minTransferMinutes": 30,
+      "platformGuidance": "Allow extra time for foot-over-bridge transfers between Platforms 1–4 and 6–10.",
+      "isDefault": false
+    },
+    {
+      "stationCode": "YPR",
+      "stationName": "Yesvantpur Junction",
+      "minTransferMinutes": 30,
+      "platformGuidance": "Use the main concourse subway when switching between East and West wings.",
+      "isDefault": false
+    }
+  ]
+}
